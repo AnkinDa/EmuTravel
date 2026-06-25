@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./core.css" rel="stylesheet">
+    <link href="./ai_assistant.css" rel="stylesheet">
+    <link href="./header.css" rel="stylesheet">
+    <link href="./home.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <title>Emu App</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-wrapper">
+            <div class="logo"><img src="./Media/logo.svg"></div>
+
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>Organize</li>
+                    <li>About us</li>
+                    <li>Login</li>
+                    <li id="language">
+                        <div class="dropdown-btn">
+                            <img src="./Media/en.svg"><i class="uil uil-angle-down"></i>
+                        </div>
+                        <div class="dropdown">
+                            <ul>
+                                <li id="it" class="lang-opt"><img src="./Media/it.svg"> <span>Italiano</span></li>
+                                <li id="en" class="lang-opt"><img src="./Media/en.svg"> <span>English</span></li>
+                                <li id="es" class="lang-opt"><img src="./Media/es.svg"> <span>Espa&ntilde;ol</span></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div id="ai_assistant">
+        <div class="chat-container">
+            <div class="header">
+                <i class="uil uil-angle-left-b"></i>
+                <img src="./Media/ai_assistant.svg" class="pfp">
+                Emu (AI)
+                <span class="online"></span>
+            </div>
+            <div class="messages">
+                <div class="message emu">
+                    <div class="user">
+                        <img src="./Media/ai_assistant.svg" class="pfp">
+                        Emu (AI)
+                        <span class="time"> &bullet; 13 minutes ago</span>
+                    </div>
+                    <div class="msg">
+                        Hello! I'm Emu, your AI assistant. I can answer questions, give information, and help guide you whenever you need support. Just ask me anything, and I'll do my best to help.
+                    </div>
+                </div>
+                <div class="message user">
+                    <div class="user">
+                        <img src="./Media/no-pfp.png" class="pfp">
+                        You
+                        <span class="time"> &bullet; Just now</span>
+                    </div>
+                    <div class="msg">
+                        Hello! I'd like to book a trip from Milan to Pisa!
+                    </div>
+                </div>
+                <div class="message emu">
+                    <div class="user">
+                        <img src="./Media/ai_assistant.svg" class="pfp">
+                        Emu (AI)
+                        <span class="time"> &bullet; 13 minutes ago</span>
+                    </div>
+                    <div class="msg">
+                        To book your trip, just fill in the homepage fields: Where from (Milan), Where to (Pisa), Departure date, and Comeback date, then tap Book your trip!. I'm here to help if you get stuck.
+                    </div>
+                </div>
+            </div>
+            <div class="chatbox">
+                <i class="uil uil-paperclip"></i>
+                <input type="text" name="message" id="message" placeholder="Insert reply...">
+                <i class="uil uil-message"></i>
+            </div>
+        </div>
+        <img src="./Media/ai_assistant.svg" class="logo">
+    </div>
+
+    <div id="book">
+        <div class="title">
+            <h1 class="title-text">Book <span class="tuo">your</span> trip</h1>
+            <h2 class="subtitle-text">Fast as an Emu</h2>
+        </div>
+
+        <div class="fields">
+            <div class="field-wrap" style="grid-column: 1 / 3; grid-row: 1 / 2;">
+                <label for="from">Where from?</label>
+                <input type="text" placeholder="Insert a city..." id="from">
+            </div>
+            <div class="field-wrap" style="grid-column: 1 / 3; grid-row: 2 / 3;">
+                <label for="to">Where to?</label>
+                <input type="text" placeholder="Insert a city...." id="to">
+            </div>
+            <div class="field-wrap" style="grid-column: 1 / 2; grid-row:  3 / 4;">
+                <label for="departure">When do you want to leave?</label>
+                <input type="date" placeholder="DD / MM / YYYY" id="departure">   
+            </div>
+            <div class="field-wrap" style="grid-column: 2 / 3; grid-row: 3 / 4;">
+                <label for="departure">When do you want to come back?</label> 
+                <input type="date" placeholder="DD / MM / YYYY" id="comeback">    
+            </div>
+            <div class="field-wrap" style="grid-column: 1 / 3; grid-row: 4 / 5">
+                <button>Book your trip!</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="testimonials">
+        <h1>Read about the experiences</h1>
+        <div class="container">
+            <div class="wrapper">
+                <div class="review-wrap">
+                    <div class="top">
+                        <img src="Media/pfp1.jpg" class="pfp">
+                        <span class="name">Lisa G.</span>
+                    </div>
+                    <div class="title">
+                        Awesome experience!
+                        <span class="time" style="font-size: 1rem; font-weight: 400; color: var(--text-secondary-color)"> &bullet; Bratislava, Slovakia</span>
+                    </div>
+                    <div class="review">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_half.svg" class="star half">
+                        <!-- <img src="Media/star_empty.svg" class="star empty"> -->
+                    </div>
+                    <div class="review">
+                        I gave EmuTravel 4.5/5 stars — it made booking my trip abroad effortless. The app is super easy to use and handled everything for me: transport, hotel, and activities were all booked in one place. Emu, the AI assistant, was especially helpful when I ran into a problem and got me back on track fast. Highly recommend EmuTravel to anyone who wants a smooth, stress-free trip.
+                    </div>
+                </div>
+                <div class="review-wrap">
+                    <div class="top">
+                        <img src="Media/pfp2.jpg" class="pfp">
+                        <span class="name">Robert M.</span>
+                    </div>
+                    <div class="title">
+                        EmuTravel is my new favourite!
+                        <span class="time" style="font-size: 1rem; font-weight: 400; color: var(--text-secondary-color)"> &bullet; Pisa, Italy</span>
+                    </div>
+                    <div class="review">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_empty.svg" class="star empty">
+                        <!-- <img src="Media/star_empty.svg" class="star empty"> -->
+                    </div>
+                    <div class="review">
+                        I rate EmuTravel 4/5 stars. The app made planning my trip much simpler by booking my transport, hotel, and activities all in one place. The interface is intuitive, and Emu, the AI assistant, was quick to help when I had a question. A few minor improvements would make it perfect, but overall it’s become my go-to travel app.
+                    </div>
+                </div>
+                <div class="review-wrap">
+                    <div class="top">
+                        <img src="Media/pfp3.jpg" class="pfp">
+                        <span class="name">Elder R.</span>
+                    </div>
+                    <div class="title">
+                        Easy to use
+                        <span class="time" style="font-size: 1rem; font-weight: 400; color: var(--text-secondary-color)"> &bullet; Valencia, Spain</span>
+                    </div>
+                    <div class="review">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <img src="Media/star_full.svg" class="star full">
+                        <!-- <img src="Media/star_empty.svg" class="star empty"> -->
+                    </div>
+                    <div class="review">
+                        EmuTravel earns a full 5/5 from me. The app was simple and reliable, booking my transport, hotel, and activities all at once so I could relax. Emu, the AI assistant, was kind and helpful when I needed support. Delightful and worry-free — highly recommended.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script src="./code.js"></script>

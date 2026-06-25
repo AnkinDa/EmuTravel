@@ -1,0 +1,149 @@
+#book {
+    display: flex;
+    flex-flow: column;
+
+    justify-content: center;
+    align-items: center;
+    
+    width: 100%;
+    height: fit-content;
+}
+
+#book .title {
+    display: flex;
+    flex-flow: column;
+
+    width: 100%;
+
+    justify-content: center;
+    align-items: center;
+}
+#book .title-text {
+    font-size: 2.2rem;
+}
+#book .subtitle-text {
+    font-size: 1rem;
+    letter-spacing: 5px;
+    margin-top: 5px;
+
+    color: var(--text-secondary-color);
+}
+
+/* #book .title-text span.tuo::after {
+    position: absolute;
+
+    overflow: hidden;
+    content: "";
+    bottom: -2px;  
+    height: .2em;
+    width: 100%;
+    background-color: var(--accent-color);
+} */
+
+#book .title-text span.tuo {
+    border-bottom: 5px solid var(--accent-color);
+}
+
+#book .fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+
+    gap: 5px;
+    width: 90%;
+}
+
+#book input {
+    padding: 5px 10px;
+    background-color: var(--background-secondary-color);
+
+    outline: none;
+    border: 2px solid var(--accent-color);
+    border-radius: 20px;
+}
+#book input::placeholder {
+    color: var(--text-secondary-color);
+}
+
+#book .field-wrap {
+    display: flex;
+    flex-flow: column;
+}
+
+#book button {
+    background-color: var(--background-secondary-color);
+    font-size: 1.2rem;
+
+    border: 2px solid var(--accent-color);
+
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 30%;
+    margin-right: 30%;
+
+    border-radius: 20px;
+
+    transition: all .2s;
+}
+
+#book button:hover {
+    filter: brightness(80%);
+}
+
+.pfp {
+    border-radius: 100%;
+
+    height: 30px;
+}
+.review-wrap .top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-weight: 800;
+}
+.review-wrap .title {
+    font-weight: 900;
+    font-size: 1.2rem;
+    margin-left: 5px;
+}
+.star {
+    width: 20px;
+    height: auto;
+}
+
+#testimonials::before {
+    display: block;
+    content: '';
+    background-color: var(--accent-color);
+    height: 2px;
+
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+#testimonials h1 {
+    text-align: center;
+}
+
+#testimonials .container {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+#testimonials .wrapper {
+    display: flex;
+    width: 130%;
+    overflow-x: scroll;
+    gap: 30px;
+    padding: 30px;
+}
+
+.review-wrap {
+    width: 500px;
+    background-color: var(--background-secondary-color);
+
+    border-radius: 30px;
+    padding: 10px;
+}
